@@ -3,10 +3,14 @@
 ## Concept
 A sentient ball of yarn with the ability to change its state when rolling over or touching pools of some magical substance. You must stop the evil that turned the main character into this ball of yarn to save his kingdom.
 
+<br />
+
 ## The Name of the game
 ### **Rolling Night**
 
-## Info Table
+<br />
+
+## Genre Info
 | Categories      | Description                                                                                                                             |
 |-----------------|-----------------------------------------------------------------------------------------------------------------------------------------|
 | Gameplay        | Puzzle                                                                                                                                  |
@@ -22,9 +26,14 @@ A sentient ball of yarn with the ability to change its state when rolling over o
 | Mood/Affect     | Light-hearted, Comedic, Quirky                                                                                                          |
 | Type of Ending  | Finite                                                                                                                                  |
 
+<br />
 
 # Product Specification
 
+<br />
+
 # Game Specification
+
+<br />
 
 # Art Specification
