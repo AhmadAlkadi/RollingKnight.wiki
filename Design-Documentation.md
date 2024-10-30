@@ -30,7 +30,36 @@ A sentient ball of yarn with the ability to change its state when rolling over o
 
 # Product Specification
 
+## Production Team
+* Various experiences from 1-10 years in programming
+* 1-4 years of art software tools
+* years of experience playing a variety of games
+
 <br />
+
+## Target
+
+ESRB rating of E for everyone. The game is meant to be on the lighter side of things visually
+
+<br />
+
+## Expected Shelf Life
+
+The game has one ending and multiple side quest. We would expect the game to be beaten within 4-8 hours
+
+## Target Platform
+
+Windows and Linux operating systems. Could support other platforms as the graphics are not particularly intense and pushing the bouundry of realism
+
+## Schedule/Milestones
+
+TBD
+
+## Localization's
+
+ English, Spanish, etc
+
+
 
 # Game Specification
 
