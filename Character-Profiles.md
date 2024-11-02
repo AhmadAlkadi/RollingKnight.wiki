@@ -1,4 +1,4 @@
-# Main Character
+# Main Character (Need to choose a Name Still)
 
 * Mouse tuned into a sentient ball of yarn
 
