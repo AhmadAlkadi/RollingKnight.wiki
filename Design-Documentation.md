@@ -53,16 +53,98 @@ Windows and Linux operating systems. Could support other platforms as the graphi
 
 ## Schedule/Milestones
 
-TBD
+* camera / world transition effect
+* interface
+  ** user interface
+  ** game start interface
+  ** game play interface
 
+* character movement
+  ** player character
+  ** enemy character
+
+* level / scene /area design
+  ** This isn't a typical level based game but the game can be cut into sections
+    ** section town
+    ** section biome
+    ** section cave
+    ** section top views
+
+* story telling scenes (Going to see of unity has an easy way to do this)
+
+* health system
+  ** A system like how the "legend of zelda works"
+
+* weapons / abilities
+  ** I'm torn on this
+    ** originally I was thinking there would magical puddles that are placed in a way to help solve going through an area
+    ** or do you gain an ability to go through an area (typical metroid-vania gameplay)
+    ** or maybe some combination of both
+
+* boss fights
+
+* Sound / Music
+ ** Need sounds when characters take action
+ ** Sounds unique to enemies to let the player know what enemy might be around
+   ** The sound may only happen within 10ft (3.232 meters) of the character
+ 
 ## Localization's
 
- English, Spanish, etc
+* English, Spanish, etc
+
+## Production Tools
+
+* Unity 6 (6000.0.24)
+* Visual Studio
+* Rider
+* Photoshop / Krita / Blender (?)
+* Microsoft Word
+* Microsoft Excel
+* <more tools to add>
 
 
 
 # Game Specification
 
+* The game plays like a mix between games like kirby, fez, tunic.
+
+* TODO: interface mockup
+
+* Story line
+  ** Character kingdom invaded and gets turned into a ball of yarn
+  ** Major Goals
+    ** Revenge against those involved in the invasion
+    ** Remove the spell / curse
+  ** Minor Goals
+    ** Help neighboring citizens (optional)
+    ** Collect optional abilities (still in discussion)
+  
+* Scripts
+ * The invasion
+ * After the invasion
+ * Looking for information
+ * A lead is found
+ * Saving minor character (optional). This optional areas do give the player something good as a reward for doing so
+ * Finding lead has gone cold as the information has died
+ * Chase another lead
+ * <will add more>
+
+* Character Profiles
+ ** main character (link to character profile page and section)
+ ** enemy 1 (link to character profile page and section)
+ ** <more to come> 
+
 <br />
 
 # Art Specification
+
+* 2D Retro look (subject to change on discussion)
+ ** Genopanic (https://www.youtube.com/watch?v=GRMibWbrZxs)
+ ** Fez (https://www.youtube.com/watch?v=tfpKTclOnfI)
+
+* Animation frames are from 2-6 frames
+* Characters should all have their own sprite sheet
+* The flora/fona can have some animated pieces to make the world feel alive
+* particle effects will be dealt with in the engine and probably won't have many frames of animation
+* we will try and persue some parallax scrolling in the backgroud
+  ** so we have the concept of foreground and background
