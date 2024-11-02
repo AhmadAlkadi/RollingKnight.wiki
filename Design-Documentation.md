@@ -55,20 +55,20 @@ Windows and Linux operating systems. Could support other platforms as the graphi
 
 * camera / world transition effect
 * interface
-  ** user interface
-  ** game start interface
-  ** game play interface
+  * user interface
+  * game start interface
+  * game play interface
 
 * character movement
-  ** player character
-  ** enemy character
+  * player character
+  * enemy character
 
 * level / scene /area design
-  ** This isn't a typical level based game but the game can be cut into sections
-    ** section town
-    ** section biome
-    ** section cave
-    ** section top views
+  * This isn't a typical level based game but the game can be cut into sections
+    * section town
+    * section biome
+    * section cave
+    * section top views
 
 * story telling scenes (Going to see of unity has an easy way to do this)
 
@@ -84,9 +84,9 @@ Windows and Linux operating systems. Could support other platforms as the graphi
 * boss fights
 
 * Sound / Music
- ** Need sounds when characters take action
- ** Sounds unique to enemies to let the player know what enemy might be around
-   ** The sound may only happen within 10ft (3.232 meters) of the character
+ * Need sounds when characters take action
+ * Sounds unique to enemies to let the player know what enemy might be around
+   * The sound may only happen within 10ft (3.232 meters) of the character
  
 ## Localization's
 
