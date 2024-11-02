@@ -26,4 +26,14 @@ From the kingdom of Murdred. The Crows learning of the peril of the Mouse Kingdo
 
 The cat kingdom (need a name for this kingdom) always had it out for the mouse kingdom. They attacked but there could more to this as even though they have had not a liking to the mouse kingdom. What has made them decide to attack now?
 
+# King of Mice
 
+* Leads the kingdom (needs name)
+* Problematic leader
+* Tasks the main character out for a quest
+
+# Witch of Azelkoth
+
+* Hooded witch that transformed the knight in the past
+* Key character in the later arcs
+* A secret past revealed 
