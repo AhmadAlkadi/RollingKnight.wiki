@@ -16,7 +16,9 @@ After awakening into a form unfamiliar to him. He went into a depressed state an
 * His body in this form is bouncy and fast moving.
 * His body can unravel but this is probably not a good idea to unravel too much as the more his body unravels the more the sense of doom falls upon him
 
-# Enemy 1
+# Crow Enemy
+
+From the kingdom of Murdred. The Crows learning of the peril of the Mouse Kingdom (need a name for the mouse kinggom). They send their spies, mercenries, and others to usurp the kingdom and gain more power
 
 *
 
