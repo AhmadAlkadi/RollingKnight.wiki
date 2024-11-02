@@ -30,6 +30,7 @@ The cat kingdom (need a name for this kingdom) always had it out for the mouse k
 
 * Leads the kingdom (needs name)
 * Problematic leader
+* Sorrowful for his past actions
 * Tasks the main character out for a quest
 
 # Witch of Azelkoth
