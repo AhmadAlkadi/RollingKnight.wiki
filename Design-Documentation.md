@@ -130,17 +130,17 @@ Windows and Linux operating systems. Could support other platforms as the graphi
  * <will add more>
 
 * Character Profiles
- ** main character (link to character profile page and section)
- ** enemy 1 (link to character profile page and section)
- ** <more to come> 
+ * main character (link to character profile page and section)
+ * enemy 1 (link to character profile page and section)
+ * <more to come> 
 
 <br />
 
 # Art Specification
 
 * 2D Retro look (subject to change on discussion)
- ** Genopanic (https://www.youtube.com/watch?v=GRMibWbrZxs)
- ** Fez (https://www.youtube.com/watch?v=tfpKTclOnfI)
+ * Genopanic (https://www.youtube.com/watch?v=GRMibWbrZxs)
+ * Fez (https://www.youtube.com/watch?v=tfpKTclOnfI)
 
 * Animation frames are from 2-6 frames
 * Characters should all have their own sprite sheet
