@@ -73,13 +73,13 @@ Windows and Linux operating systems. Could support other platforms as the graphi
 * story telling scenes (Going to see of unity has an easy way to do this)
 
 * health system
-  ** A system like how the "legend of zelda works"
+  * A system like how the "legend of zelda works"
 
 * weapons / abilities
-  ** I'm torn on this
-    ** originally I was thinking there would magical puddles that are placed in a way to help solve going through an area
-    ** or do you gain an ability to go through an area (typical metroid-vania gameplay)
-    ** or maybe some combination of both
+  * I'm torn on this
+    * originally I was thinking there would magical puddles that are placed in a way to help solve going through an area
+    * or do you gain an ability to go through an area (typical metroid-vania gameplay)
+    * or maybe some combination of both
 
 * boss fights
 
@@ -111,36 +111,42 @@ Windows and Linux operating systems. Could support other platforms as the graphi
 * TODO: interface mockup
 
 * Story line
-  ** Character kingdom invaded and gets turned into a ball of yarn
-  ** Major Goals
-    ** Revenge against those involved in the invasion
-    ** Remove the spell / curse
-  ** Minor Goals
-    ** Help neighboring citizens (optional)
-    ** Collect optional abilities (still in discussion)
-  
+  * Character kingdom invaded and gets turned into a ball of yarn
+  * Major Goals
+    * Revenge against those involved in the invasion
+    * Remove the spell / curse
+  * Minor Goals
+    * Help neighboring citizens (optional)
+    * Collect optional abilities (still in discussion)
+
+<br />  
+
 * Scripts
- * The invasion
- * After the invasion
- * Looking for information
- * A lead is found
- * Saving minor character (optional). This optional areas do give the player something good as a reward for doing so
- * Finding lead has gone cold as the information has died
- * Chase another lead
- * <will add more>
+  * The invasion
+  * After the invasion
+  * Looking for information
+  * A lead is found
+  * Saving minor character (optional). This optional areas do give the player something good as a reward for doing so
+  * Finding lead has gone cold as the information has died
+  * Chase another lead
+  * \<will add more\>
+
+<br />
 
 * Character Profiles
- * main character (link to character profile page and section)
- * enemy 1 (link to character profile page and section)
- * <more to come> 
+  * main character (link to character profile page and section)
+  * enemy 1 (link to character profile page and section)
+  * <more to come> 
 
 <br />
 
 # Art Specification
 
 * 2D Retro look (subject to change on discussion)
- * Genopanic (https://www.youtube.com/watch?v=GRMibWbrZxs)
- * Fez (https://www.youtube.com/watch?v=tfpKTclOnfI)
+  * Genopanic (https://www.youtube.com/watch?v=GRMibWbrZxs)
+  * Fez (https://www.youtube.com/watch?v=tfpKTclOnfI)
+
+<br />
 
 * Animation frames are from 2-6 frames
 * Characters should all have their own sprite sheet
