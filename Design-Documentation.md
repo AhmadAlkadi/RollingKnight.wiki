@@ -80,8 +80,25 @@ Windows and Linux operating systems. Could support other platforms as the graphi
     * originally I was thinking there would magical puddles that are placed in a way to help solve going through an area
     * or do you gain an ability to go through an area (typical metroid-vania gameplay)
     * or maybe some combination of both
+  * Nam Nguyen: 
+    * He can use thread to attack
+    * He can roll his threads/yarn into a smaller ball to attack. Or he can use thread as weapon
+    * He roll in to fire (tourch), then he can use fire to burn his "small ball of yarn" to enemy (30s duration)
+    ![A yarn of ball shoots out mini flaming balls](Images/yarn_of_ball_shoots_mini_flaming_balls.webp)
+    * He roll into vibes srpout which make him bigger so he can attack emeny by rolling over them (like mario becomes bigger when eats mushroom) (30s duration)
+    ![A yarn of ball made of roots, vibes, the size is bigger](Images/sprout_of_ball.webp)
+    * He roll into ice crystal, he will be frozen and can roll over the traps without damage or he takes less damages from enemy (30s duration), but can not jump or bounce, move faster
+    ![A frozen yarn of ball](Images/frozen_yarn_of_ball.webp)
+    * He roll into toxic chemical, he will roll very slow but kill the enemy if they touch him (30s duration)
 
 * boss fights
+  * Nam Nguyen:
+    * The boss can cast spell:
+      * Fire balls
+      * Freeze the target (make the ball can not jump)
+      * Toxic the target (make the ball move slowly)
+    * Immune with toxic
+    * Can fly/teleport
 
 * Sound / Music
  * Need sounds when characters take action
