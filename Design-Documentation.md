@@ -85,7 +85,7 @@ Windows and Linux operating systems. Could support other platforms as the graphi
     * He can roll his threads/yarn into a smaller ball to attack. Or he can use thread as weapon
     * He roll in to fire (tourch), then he can use fire to burn his "small ball of yarn" to enemy (30s duration)
     ![A yarn of ball shoots out mini flaming balls](Images/yarn_of_ball_shoots_mini_flaming_balls.webp)
-    * He roll into vibes srpout which make him bigger so he can attack emeny by rolling over them (like mario becomes bigger when eats mushroom) (30s duration)
+    * He roll into vibes sprout which make him bigger so he can attack emeny by rolling over them (like mario becomes bigger when eats mushroom) (30s duration)
     ![A yarn of ball made of roots, vibes, the size is bigger](Images/sprout_of_ball.webp)
     * He roll into ice crystal, he will be frozen and can roll over the traps without damage or he takes less damages from enemy (30s duration), but can not jump or bounce, move faster
     ![A frozen yarn of ball](Images/frozen_yarn_of_ball.webp)
