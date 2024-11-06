@@ -1,8 +1,9 @@
 # November 6
 
-## Subject
+## Subject of Discussion
 
-Tasks
+* Tasks
+* RPG?
 
 ## Art
 
