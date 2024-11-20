@@ -79,3 +79,5 @@ How popular does it seem like this game would be?
 # November 20
 
 * Talk about tasks
+* update wiki with work that has been done
+* close issues today
