@@ -61,7 +61,13 @@ Windows and Linux operating systems. Could support other platforms as the graphi
 
 * character movement
   * player character
+    * character can move left/right
+    * character can jump
+    * character can attack either on ground or in air
+    * character can dash on the ground
   * enemy character
+    * Crows
+      * can attack by running into the player
 
 * level / scene /area design
   * This isn't a typical level based game but the game can be cut into sections
