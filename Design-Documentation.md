@@ -90,6 +90,7 @@ Windows and Linux operating systems. Could support other platforms as the graphi
     ![A yarn of ball shoots out mini flaming balls](Images/yarn_of_ball_shoots_mini_flaming_balls.webp)
     <br />
     * He roll into vibes sprout which make him bigger so he can attack enemy by rolling over them (like mario becomes bigger when eats mushroom) (30s duration)
+
     ![A yarn of ball made of roots, vibes, the size is bigger](Images/sprout_of_ball.webp)
     <br />
     * He roll into ice crystal, he will be frozen and can roll over the traps without damage or he takes less damages from enemy (30s duration), but can not jump or bounce, move faster
