@@ -86,12 +86,13 @@ Windows and Linux operating systems. Could support other platforms as the graphi
     * He can use thread to attack
     * He can roll his threads/yarn into a smaller ball to attack. Or he can use thread as weapon
     * He roll in to fire (torch), then he can use fire to burn his "small ball of yarn" to enemy (30s duration)
+    * Player will move and dash faster
     ![A yarn of ball shoots out mini flaming balls](Images/yarn_of_ball_shoots_mini_flaming_balls.webp)
+    <br />
     * He roll into vibes sprout which make him bigger so he can attack enemy by rolling over them (like mario becomes bigger when eats mushroom) (30s duration)
     ![A yarn of ball made of roots, vibes, the size is bigger](Images/sprout_of_ball.webp)
+    <br />
     * He roll into ice crystal, he will be frozen and can roll over the traps without damage or he takes less damages from enemy (30s duration), but can not jump or bounce, move faster
-    ![A frozen yarn of ball](Images/frozen_yarn_of_ball.webp)
-    * He roll into toxic chemical, he will roll very slow but kill the enemy if they touch him (30s duration)
     * Freeze enemy
       * allows the player to treat enemies as platforms
       * There's a time limit for how long this will last and the enemy shall die when the time limit is reached
@@ -99,6 +100,8 @@ Windows and Linux operating systems. Could support other platforms as the graphi
       * The player (in the air) can pound hard onto the ground which will allow weak structures to be broken through
     * Melt
       * Allow the player to melt itself in this form allowing the player to be able to fit through small holes in the walls, etc
+    ![A frozen yarn of ball](Images/frozen_yarn_of_ball.webp)
+    * He roll into toxic chemical, he will roll very slow but kill the enemy if they touch him (30s duration)
 
 * boss fights
   * Nam Nguyen:
