@@ -79,5 +79,16 @@ How popular does it seem like this game would be?
 # November 20
 
 * Talk about tasks
+  * Finding the sounds will be complete by next week
+  * animation hook will be complete next week for the main character. Need to assign someone for the enemies
+  * creation of play area
+    * Have a quick writeup of how to make some of the levels
+  * need to get all work combined next week
+  * knock back and characater health
+  * need to get health interface done next week
 * update wiki with work that has been done
+  * move discussions to game design document
 * close issues today
+
+# November 27
+
