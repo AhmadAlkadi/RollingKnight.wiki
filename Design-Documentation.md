@@ -6,7 +6,7 @@ A sentient ball of yarn with the ability to change its state when rolling over o
 <br />
 
 ## The Name of the game
-### **Rolling Night**
+### **Rolling Knight**
 
 <br />
 
@@ -53,40 +53,44 @@ Windows and Linux operating systems. Could support other platforms as the graphi
 
 ## Schedule/Milestones
 
-* camera / world transition effect
+* Camera / World Transition Effect
 * interface
   * user interface
   * game start interface
   * game play interface
 
-* character movement
+* Character Movement
   * player character
     * character can move left/right
     * character can jump
     * character can attack either on ground or in air
     * character can dash on the ground
-  * enemy character
+  * Enemy Characters
     * Crows
       * can attack by running into the player
+    * Cats
+      * Can attack by attacking with a sword
+    * Wizard
+      * Can attack by firing a homing projectile
 
 * level / scene /area design
   * This isn't a typical level based game but the game can be cut into sections
-    * section town
     * section biome
     * section cave
-    * section top views
 
-* story telling scenes (Going to see of unity has an easy way to do this)
+* story telling scenes
 
 * health system
   * A system like how the "legend of zelda works"
     * An health point system where it takes 3 hits for the player to die
 
 * weapons / abilities
-  * originally I was thinking there would magical puddles that are placed in a way to help solve going through an area
+  * There are magical puddles that are placed in a way to help solve going through an area
     * The abilities have a time limit
-    * the abilities consist of the elements, Fire, Water, Earth, Wind
+    * the abilities consist of the elements: Fire, Water, Earth, and Wind
       * We only have time for Fire and Ice elements
+        * Fire: Allows the player to attack with a fire projectile, capable of burning certain objects
+        * Ice: Allows the player to attack with an ice projectile, capable of freezing certain objects and allowing the player to move them
 
   * Nam Nguyen: 
     * He can use thread to attack
@@ -144,7 +148,7 @@ Windows and Linux operating systems. Could support other platforms as the graphi
 
 # Game Specification
 
-* The game plays like a mix between games like kirby, fez, tunic.
+* The game plays like a mix between games like Kirby, Fez, Tunic.
 
 * TODO: interface mockup
 
