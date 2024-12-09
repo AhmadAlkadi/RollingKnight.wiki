@@ -10,5 +10,6 @@ Any tutorials in written or video format and other potential information that ca
 # Webpage Links
 * move through editor - https://docs.unity3d.com/Manual/SceneViewNavigation.html#flythrough
 * unity manual - https://docs.unity3d.com/Manual/unity-editor.html
+* merge tool for unity and prefabs files - https://www.youtube.com/watch?v=xkxLbViPWh8&list=PLfzRE3jwttzy32xYCgal5byYJqkl6ZGSq&index=6
 
 # Other Resources
