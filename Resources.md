@@ -4,7 +4,11 @@ Any tutorials in written or video format and other potential information that ca
 
 * art style inspiration 1 - https://www.youtube.com/watch?v=tfpKTclOnfI
 * art style inspiration 2 - https://www.youtube.com/watch?v=GRMibWbrZxs
+* sprite splicing - https://www.youtube.com/watch?v=ryISV_nH8qw&list=PLfzRE3jwttzy32xYCgal5byYJqkl6ZGSq&index=5
+* animation - https://www.youtube.com/watch?v=hkaysu1Z-N8&list=PLfzRE3jwttzy32xYCgal5byYJqkl6ZGSq&index=4
 
 # Webpage Links
+* move through editor - https://docs.unity3d.com/Manual/SceneViewNavigation.html#flythrough
+* unity manual - https://docs.unity3d.com/Manual/unity-editor.html
 
 # Other Resources
