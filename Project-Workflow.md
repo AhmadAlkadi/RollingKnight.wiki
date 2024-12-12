@@ -36,3 +36,8 @@ Doing this will allow the merging of the scenes,tests, etc smoother and less pro
 [With Unity opened]:
 
 We can create our test scene (assume "Test Scene" as an example) that gets created
+
+# Test
+
+* have someone test and report to Aire30 for merging since he will be the acting merge master to make sure things go in smoothly.
+* Testing consist of making sure the test scene works and the other test scenes haven't broken unless expected (best to update them instead of leaving them broken if possible)
