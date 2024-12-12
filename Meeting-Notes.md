@@ -82,9 +82,9 @@ How popular does it seem like this game would be?
   * Finding the sounds will be complete by next week
   * animation hook will be complete next week for the main character. Need to assign someone for the enemies
   * creation of play area
-    * Have a quick writeup of how to make some of the levels
+    * Have a quick write up of how to make some of the levels
   * need to get all work combined next week
-  * knock back and characater health
+  * knock back and character health
   * need to get health interface done next week
 * update wiki with work that has been done
   * move discussions to game design document
@@ -92,3 +92,5 @@ How popular does it seem like this game would be?
 
 # November 27
 
+* last bit of bugs to fix and get first initial release of the game
+* anything beyond this would be more bug fixes and any extra features we would like to show up for the demo
