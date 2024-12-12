@@ -65,6 +65,8 @@ Windows and Linux operating systems. Could support other platforms as the graphi
     * character can jump
     * character can attack either on ground or in air
     * character can dash on the ground
+    * character can shoot when they have element
+    * character can change elements
   * Enemy Characters
     * Crows
       * can attack by running into the player
@@ -83,6 +85,7 @@ Windows and Linux operating systems. Could support other platforms as the graphi
 * health system
   * A system like how the "legend of zelda works"
     * An health point system where it takes 3 hits for the player to die
+    * Get knocked back when hit and become invincible like zelda games
 
 * weapons / abilities
   * There are magical puddles that are placed in a way to help solve going through an area
@@ -124,6 +127,7 @@ Windows and Linux operating systems. Could support other platforms as the graphi
       * Toxic the target (make the ball move slowly)
     * Immune with toxic
     * Can fly/teleport
+    * Was not implemented in the demo but the idea of the boss fight is for the actual game
 
 * Sound / Music
  * Need sounds when characters take action
