@@ -180,8 +180,8 @@ Windows and Linux operating systems. Could support other platforms as the graphi
 <br />
 
 * Character Profiles
-  * main character (link to character profile page and section)
-  * enemy 1 (link to character profile page and section)
+  * [main character](https://github.com/AhmadAlkadi/RollingKnight/wiki/Character-Profiles)
+  * [enemy](https://github.com/AhmadAlkadi/RollingKnight/wiki/Character-Profiles)
   * more in the future
 
 <br />
