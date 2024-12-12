@@ -182,7 +182,7 @@ Windows and Linux operating systems. Could support other platforms as the graphi
 * Character Profiles
   * main character (link to character profile page and section)
   * enemy 1 (link to character profile page and section)
-  * <more to come> 
+  * more in the future
 
 <br />
 
