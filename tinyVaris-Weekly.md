@@ -55,4 +55,8 @@ Brief concept art was also formed for two kinds of enemies, crows and cats, alon
   - Includes four “kingdoms”: Forest, Frost, Fire, Darkness
 - Reviewing an issue where you cannot build the final project
 
+# Week 6/7
+- Worked on Game Manual document
+- Worked on Post Mortem document
+
 
