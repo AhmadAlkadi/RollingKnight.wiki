@@ -30,6 +30,6 @@ Hold `SHIFT` - Run
 
 
 # Characters
-
+- Visit the [Character](https://github.com/AhmadAlkadi/RollingKnight/wiki/Character-Profiles)
 # Story and Setting
 - Visit the [Story](https://github.com/AhmadAlkadi/RollingKnight/wiki/Story)
