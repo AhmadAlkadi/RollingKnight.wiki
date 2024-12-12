@@ -32,3 +32,4 @@ Hold `SHIFT` - Run
 # Characters
 
 # Story and Setting
+- Visit the story tab (https://github.com/AhmadAlkadi/RollingKnight/wiki/Story)
