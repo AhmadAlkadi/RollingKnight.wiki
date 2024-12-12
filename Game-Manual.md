@@ -1,5 +1,5 @@
 # Gameplay
-### --Navigate Menu--
+### Navigate Menu
 `UP` and `DOWN Arrow Keys` - Navigate menu screens
 
 `ENTER Key` - Confirm
@@ -7,7 +7,7 @@
 `LEFT CLICK` or `SPACEBAR` - Advance story
 
 
-### --Game--
+### Game
 `W/D` or `LEFT/RIGHT Arrow Keys` - Move left/right
 
 Hold `SHIFT` - Run
